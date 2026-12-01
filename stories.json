@@ -1,0 +1,135 @@
+{
+  "style_lock": "stylized 3D cartoon animation, simple round character proportions, big expressive eyes, vast magical forest, soft lighting, glowing particles, Zelda Breath of the Wild inspired stylized textures, vibrant fantasy colors, high detail",
+  "stories": [
+    {
+      "id": "little_fox_first_tree",
+      "title": "The Little Fox and the First Tree",
+      "format": "mixed",
+      "episode_title": "The Little Fox and the First Tree | Dongeng Fantasi",
+      "scenes": [
+        {
+          "scene_number": 1,
+          "visual_prompt": "A cute simple cartoon orange fox with big expressive eyes standing on a mossy cliff looking over a vast magical glowing 3D forest, floating light particles, crystal-winged birds flying in the distance",
+          "narration_en": "Deep within the whispering woods, a young fox named Finn gazed across the valley of light, searching for the legendary First Tree.",
+          "subtitle_id": "Jauh di dalam hutan berbisik, seekor rubah muda bernama Finn menatap lembah cahaya, mencari Pohon Awal yang legendaris."
+        },
+        {
+          "scene_number": 2,
+          "visual_prompt": "A simple cartoon orange fox meeting a majestic luminescent glowing deer and a crystal-winged bird in a dark enchanted forest clearing, swirling shadow mist and warm golden light contrasting",
+          "narration_en": "Along the path, he met a glowing stag who warned him that creeping shadows were dimming the forest's ancient magic.",
+          "subtitle_id": "Di sepanjang jalan, ia bertemu rusa bercahaya yang memperingatkannya bahwa bayangan mulai meredupkan sihir kuno hutan."
+        },
+        {
+          "scene_number": 3,
+          "visual_prompt": "A small cartoon fox touching the glowing roots of a colossal ancient luminous tree, golden light waves spreading across a stylized 3D forest, emotional uplifting atmosphere",
+          "narration_en": "With quiet courage, Finn placed his paw upon the First Tree's roots, awakening a warm light that restored harmony between shadow and dawn.",
+          "subtitle_id": "Dengan keberanian yang tenang, Finn meletakkan kakinya di akar Pohon Awal, membangkitkan cahaya hangat yang memulihkan harmoni bayangan dan fajar."
+        }
+      ]
+    },
+    {
+      "id": "young_bear_dimension_rift",
+      "title": "The Young Bear and the Dimension Rift",
+      "format": "mixed",
+      "episode_title": "The Young Bear and the Dimension Rift | Petualangan Fantasi",
+      "scenes": [
+        {
+          "scene_number": 1,
+          "visual_prompt": "A young minimal cartoon bear in a round simple 3D style crossing a pastel-colored giant forest toward floating valleys, glowing rivers, and soft clouds",
+          "narration_en": "A young bear began an extraordinary journey through a giant forest where floating valleys rose above rivers that shimmered like stars.",
+          "subtitle_id": "Seekor beruang muda memulai perjalanan luar biasa melintasi hutan raksasa tempat lembah terapung menjulang di atas sungai yang berkilau seperti bintang."
+        },
+        {
+          "scene_number": 2,
+          "visual_prompt": "A surprised young cartoon bear discovering a glowing crack in the sky above a pastel fantasy forest, colorful rift magic, distant fantasy animals",
+          "narration_en": "Near a silver waterfall, he discovered a crack in the sky spilling strange energy into the peaceful animal kingdom.",
+          "subtitle_id": "Di dekat air terjun perak, ia menemukan retakan di langit yang menumpahkan energi asing ke kerajaan para binatang yang damai."
+        },
+        {
+          "scene_number": 3,
+          "visual_prompt": "A brave young cartoon bear facing a friendly stylized fantasy monster made of leaves and crystal shards beside a glowing river",
+          "narration_en": "From the rift emerged a wild forest monster, yet fear gave way to curiosity as the bear saw loneliness behind its glowing eyes.",
+          "subtitle_id": "Dari retakan itu muncullah monster hutan liar, tetapi rasa takut berubah menjadi rasa ingin tahu ketika beruang melihat kesendirian di mata bercahaya monster itu."
+        }
+      ]
+    },
+    {
+      "id": "adventurous_rabbit_portal",
+      "title": "The Adventurous Rabbit and the Portal",
+      "format": "mixed",
+      "episode_title": "The Adventurous Rabbit and the Portal | Fantasi Epik",
+      "scenes": [
+        {
+          "scene_number": 1,
+          "visual_prompt": "An exaggerated modern cartoon rabbit adventurer entering a magical multi-layer forest of colossal roots, giant luminous mushrooms, and tiny portals",
+          "narration_en": "An adventurous rabbit stepped beneath enormous roots and entered a forest where mushrooms glowed and tiny portals breathed with hidden futures.",
+          "subtitle_id": "Seekor kelinci petualang melangkah di bawah akar raksasa dan memasuki hutan tempat jamur bercahaya serta portal kecil berdenyut dengan masa depan tersembunyi."
+        },
+        {
+          "scene_number": 2,
+          "visual_prompt": "A cartoon rabbit standing before an ancient portal guardian between glowing mushrooms, ancient runes and a gigantic tree, cinematic fantasy lighting",
+          "narration_en": "At the heart of the woods, an ancient guardian offered a difficult choice: save the forest or follow the destiny of the portal keeper.",
+          "subtitle_id": "Di jantung hutan, seorang penjaga kuno menawarkan pilihan sulit: menyelamatkan hutan atau mengikuti takdir sebagai penjaga portal."
+        },
+        {
+          "scene_number": 3,
+          "visual_prompt": "A determined cartoon rabbit holding the palm of a tiny glowing portal while luminous roots surround it in a vast modern stylized fantasy forest",
+          "narration_en": "The rabbit chose to protect both, trusting his courage to unite the wandering magic and the ancient forest.",
+          "subtitle_id": "Kelinci itu memilih melindungi keduanya, mempercayai keberaniannya untuk menyatukan sihir yang mengembara dan hutan kuno."
+        }
+      ]
+    },
+    {
+      "id": "little_bird_forest_artifact",
+      "title": "The Little Bird and the Forest Artifact",
+      "format": "mixed",
+      "episode_title": "The Little Bird and the Forest Artifact | Dunia Hutan",
+      "scenes": [
+        {
+          "scene_number": 1,
+          "visual_prompt": "A simple small cartoon bird flying across a vast 3D fantasy forest toward misty mountains, turquoise lake, cinematic soft clouds and natural colors",
+          "narration_en": "High above a boundless forest, a little bird flew toward mountains veiled by mist and a lake that mirrored the sleeping sky.",
+          "subtitle_id": "Tinggi di atas hutan tanpa batas, seekor burung kecil terbang menuju pegunungan yang diselimuti kabut dan danau yang memantulkan langit yang terlelap."
+        },
+        {
+          "scene_number": 2,
+          "visual_prompt": "A tiny cartoon bird discovering an ancient glowing stone artifact beside a giant fantasy tree, mystical runes and drifting forest spirits",
+          "narration_en": "In the shadow of a mountain elder tree, it found an ancient artifact humming gently among drifting forest spirits.",
+          "subtitle_id": "Di bawah bayangan pohon tetua pegunungan, ia menemukan artefak kuno yang berdengung lembut di antara roh hutan yang melayang."
+        },
+        {
+          "scene_number": 3,
+          "visual_prompt": "A small brave cartoon bird lifting an ancient golden artifact, awakening luminous forest spirits across mountains, lake, and enormous trees",
+          "narration_en": "When the bird awakened the artifact, forest spirits rose around it, reminding every creature that responsibility begins with balance.",
+          "subtitle_id": "Saat burung membangkitkan artefak itu, roh hutan bangkit di sekelilingnya, mengingatkan semua makhluk bahwa tanggung jawab dimulai dari keseimbangan."
+        }
+      ]
+    },
+    {
+      "id": "little_wolf_blue_forest",
+      "title": "The Little Wolf and the Blue Forest",
+      "format": "mixed",
+      "episode_title": "The Little Wolf and the Blue Forest | Fantasi Gelap Ringan",
+      "scenes": [
+        {
+          "scene_number": 1,
+          "visual_prompt": "A small chibi cartoon wolf exploring a vast night forest lit by blue magical flowers, glowing runes, shadow creatures, and breathing ancient trees",
+          "narration_en": "In a vast night forest, a small chibi wolf followed blue flowers toward ancient runes he did not yet understand.",
+          "subtitle_id": "Di hutan malam yang luas, seekor serigala chibi kecil mengikuti bunga biru menuju rune kuno yang belum ia pahami."
+        },
+        {
+          "scene_number": 2,
+          "visual_prompt": "A small nervous cartoon wolf facing friendly shadow creatures near a breathing glowing blue rune tree in a stylized 3D forest",
+          "narration_en": "Shadow creatures blocked the path, and the wolf learned that fear could speak with a voice only courage could answer.",
+          "subtitle_id": "Makhluk bayangan menghalangi jalan, dan serigala itu belajar bahwa ketakutan memiliki suara yang hanya bisa dijawab oleh keberanian."
+        },
+        {
+          "scene_number": 3,
+          "visual_prompt": "A brave small wolf discovering his glowing identity symbol beneath a breathing ancient tree while dimensional guardians emerge in blue light",
+          "narration_en": "He found a glowing symbol beneath the breathing tree, discovering that his identity was not the absence of fear, but the choice to move forward.",
+          "subtitle_id": "Ia menemukan simbol bercahaya di bawah pohon yang berdenyut, menyadari bahwa identitasnya bukan ketiadaan rasa takut, melainkan pilihan untuk melangkah maju."
+        }
+      ]
+    }
+  ]
+}
